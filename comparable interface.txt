@@ -1,0 +1,98 @@
+Compatable interface present in java.lang package and it contains only one method that is comparedTo() method.
+
+public int compareTo(Object obj)
+
+example
+--------
+obj1.compareTo(obj2);
+
+|-> returns +ve if any only id Obj1 has to come before Obj2.
+|-> return -ve if Obj1 has to come after Obj2
+|-> return 0 if Obj1 and Obj2 are same
+
+comparator
+----------
+comparator is an interface present in java.util.package. this interface defines the following 2 methods.
+
+1)public int compare(Object1 obj1, Object obj2);
+
+compare method internally calls the compareTo() method analysis.
+
+|-> returns -ve if and only id Obj1 has to come before Obj2.
+|-> return +ve if Obj1 has to come after Obj2.
+|-> return 0 if Obj1 and Obj2 are same.
+
+2) public Boolean equals(Object obj);
+whenever we are implementing comparator interface we have to provide only implementation for compare() method.
+implementing equals() method is optional because it is already available from Object class through inheritance
+
+write a program to insert String objects into the TreeSet where the sorting order is reverse of alphabetical order.
+
+
+Queue Interface
+-----------------
+1.it was introduced in jdk 1.5v
+2.it is a direct child interface to collection interface.
+3. it is not index based.
+4. it allow's duplicate elements.
+5. it is able to manage all the elements as per prior to the processing.
+6. it is able to follow[First IN First Out], but implementation class may or may not follow FIFO
+7. it is able to follow natural ordering.
+8. it allow's only homogeneous elements.
+9. it doesn't allow null elements.
+10. it allows only comparable elements, if we add non-comparable elements then we must use java.util.comparator.
+
+PriorityQueue
+--------------
+Priority Queue works based on tree nodes like in normal sorting order parent node should be small compared to child node & 
+
+in custom sorting parent node should be large compared to child node 
+1.it was introduced in jdk 1.5v
+2. it is not a legacy collection.
+3. it is an implementation class to Queue interface.
+4. it is not index based.
+5. it allow's duplicate elements.
+6. it is able to manage all elements prior to the processing as per elements priority.
+7. it is able to follow natural sorting order.
+8. it is allows only homogenous elements.
+9. it doesn't allow null elements.
+10. it allows only comparable elements. if we add non-comparable elements then we must use java.util.comparator.
+11. it is internal data structure is heap array. it is not synchronized.
+12 it allows more than one thread at time to access data.
+13. it follows parallel execution.
+14. it reduces application execution time.
+15. it improves application performance
+16. it is not a guarantee for data consistency
+17. it is not thread safe
+
+Dequeue
+--------
+1.it was introduced in jdk 1.6v
+2. means of double ended queue.
+3. child interface to Queue interface.
+in general Queue are able to follow FIFO, where insertion will be provided in the rear side and removal will be performed at head side, but dequeue are able to allow insertion and deletions at both sides.
+
+ArrayDequeue
+------------
+1. it was introduced in jdk 1.6 version.
+2. it is not a legacy collection.
+3. it is an implementation class to the Dequeu interface.
+4. it is no index based.
+5. it is able to follow insertion and deletions both sides of the dequw.
+6. it is not following insertion order.
+7. it is not following sorting order.
+8. it allows duplicates.
+9. it allows heterogeneous elements.
+10. it doesn't allow null elements.
+11. it allows directly non comparable elements.
+12. it is internal data structure is resizable array.
+13. its internal data structure is resizable array.
+14. it is faster than stack and faster than linked list.
+15. it is suggestable for frequent insertion and deletions.
+16. it is not synchronized.
+17. it allows more than one thread at a time.
+18. it follows parallel execution over the threads.
+19. it will reduce application execution time.
+20. it will increase application performace.
+21. it is not a guarantee for data consistency.
+22. it is not a thread safe resources.
